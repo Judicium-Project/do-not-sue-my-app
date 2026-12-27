@@ -1,0 +1,59 @@
+# Judicium-Project Attribution License (JP-A) 1.0
+
+Copyright (c) 2026 Judicium-Project (github.com/Judicium-Project). All rights reserved except as granted below.
+
+## 1. Definitions
+
+"Software" means the skill files, documentation, templates, and other materials in this repository.
+
+"You" means the individual or entity exercising rights under this license.
+
+"Commercial Use" means any use intended for or directed toward commercial advantage or monetary compensation, including using the Software to build, operate, or sell a product or service.
+
+"Modified Version" means any copy of the Software that has been changed, extended, translated, or combined with other material.
+
+"Resell" means charging money for the Software itself, or for a Modified Version of the Software, where the main value of the offering is the Software or its files. It does not include charging for an application, service, or website that you build with the help of the Software.
+
+"Your Output" means any text, policy draft, code, configuration, or other material that you generate or adapt using the Software for your own project.
+
+## 2. Grant
+
+Subject to this license, the copyright holder grants you a free, non-exclusive, worldwide, royalty-free license to use, copy, modify, and distribute the Software, including for Commercial Use.
+
+## 3. Use to build your own projects
+
+You may use the Software to build, run, and sell your own applications, websites, and services, including commercial ones. No attribution is required in your application, website, or product, except as stated in Section 5 when you distribute the Software itself.
+
+## 4. Distributing the Software or Modified Versions
+
+You may distribute the Software or a Modified Version, free or paid, only if all of the following are true:
+
+(a) the distribution is not a Resell;
+(b) the copy keeps the notices in Section 5 intact;
+(c) a Modified Version is clearly marked as modified and states what was changed;
+(d) it links to the original repository at github.com/Judicium-Project; and
+(e) it does not imply endorsement by the copyright holder.
+
+## 5. Attribution
+
+Every copy, Modified Version, or derivative work of the Software must keep this notice visible and credit "Judicium-Project (github.com/Judicium-Project)" as the original author. Removing or altering the credit is a breach of this license.
+
+## 6. Resale
+
+Reselling the Software or any Modified Version, or offering it as a paid product, plugin, or subscription in its own right, requires a separate written license from the copyright holder.
+
+## 7. Your Output
+
+Your Output belongs to you. You may use, sell, and distribute it without attribution and without restriction under this license. The copyright holder claims no rights in Your Output, except that Your Output may not reproduce substantial portions of the Software's template files as a standalone product.
+
+## 8. Termination
+
+This license terminates automatically if you breach Section 4, 5, or 6. Upon termination you must stop distributing the Software and any Modified Versions. Your Output that you already created remains yours. If you cure a breach within 30 days of written notice, the license is restored.
+
+## 9. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE SOFTWARE IS NOT LEGAL ADVICE. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE, ITS USE, OR YOUR OUTPUT.
+
+## 10. Not an open source license
+
+This is a source-available license. It is not approved by the Open Source Initiative.
